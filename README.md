@@ -2,6 +2,8 @@
 
 > Project management / PMO case study on **synthetic data**. Sahyog Financial Group, its people and projects are fictional.
 
+> **How this was built:** with AI assistance. AI tools (such as Claude, ChatGPT or Gemini) helped with the code, formulas, data and documentation. Author: Salil Gokhale.
+
 ## The situation
 
 Sahyog Financial Group (a bank and a health insurer) runs **8 change projects worth Rs 530 lakh**: Video KYC, a loan fast-track lane, NHCX cashless claims, UPI AutoPay, AML alert tuning, branch MIS, a hospital empanelment portal and a core banking upgrade. Every week each project manager sends a status update. As the PMO analyst, the job is to turn 26 weeks of updates into one honest view: **which projects are really in trouble, why, and what the steering committee should decide.**
